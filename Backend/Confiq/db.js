@@ -1,9 +1,11 @@
-require('dotenv').config();
 const Sequelize = require('sequelize');
 
-const db = new Sequelize(process.env.DATABASE_URL || 'mysql://root:SgmJlxJwRnrCIIfBUMCEOoqwAKZPcCYf@tokaido.proxy.rlwy.net:36171/railway', {
+const db = new Sequelize('zamato', 'root', 'Himanshu@91', {
+  host: 'localhost',
   dialect: 'mysql',
   logging: false,
 });
+
+ 
 
 module.exports = db;
